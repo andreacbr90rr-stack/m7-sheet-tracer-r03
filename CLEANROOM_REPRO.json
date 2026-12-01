@@ -1,0 +1,268 @@
+{
+ "procedure": "package copied to an empty directory; inputs downloaded fresh from the public bucket; scripts/00_get_inputs.sh, 01_val.sh, 02_main.sh, 04_generalisation.sh, 03_ext.sh, src/make_benchmark.py, 05_figures.sh (without RENDER) run in sequence; generalisation used the shipped data/pick_*.json seeds",
+ "date": "2026-12-01 (Europe/Rome)",
+ "note": "the package code differs from the clean-room copy only in docstrings and the provenance string written to meta.json",
+ "all_identical": true,
+ "runs": [
+  {
+   "run": "ext_r02alg",
+   "reproduced": {
+    "area_geom_cm2": 9.837,
+    "clean_noint_cm2": 5.113,
+    "jump_edge_frac": 0.02534,
+    "interp_cells": 72405,
+    "valid_cells": 2709406
+   },
+   "shipped": {
+    "area_geom_cm2": 9.837,
+    "clean_noint_cm2": 5.113,
+    "jump_edge_frac": 0.02534,
+    "interp_cells": 72405,
+    "valid_cells": 2709406
+   },
+   "identical": true
+  },
+  {
+   "run": "ext_r03",
+   "reproduced": {
+    "area_geom_cm2": 5.958,
+    "clean_noint_cm2": 5.16,
+    "jump_edge_frac": 0.00464,
+    "interp_cells": 0,
+    "valid_cells": 1772654
+   },
+   "shipped": {
+    "area_geom_cm2": 5.958,
+    "clean_noint_cm2": 5.16,
+    "jump_edge_frac": 0.00464,
+    "interp_cells": 0,
+    "valid_cells": 1772654
+   },
+   "identical": true,
+   "measured": {
+    "wall_s": 292.7,
+    "peak_rss_mb": 3030.0
+   }
+  },
+  {
+   "run": "gen_PHerc0191_r02alg",
+   "reproduced": {
+    "area_geom_cm2": 2.859,
+    "clean_noint_cm2": 0.474,
+    "jump_edge_frac": 0.07798,
+    "interp_cells": 55672,
+    "valid_cells": 584903
+   },
+   "shipped": {
+    "area_geom_cm2": 2.859,
+    "clean_noint_cm2": 0.474,
+    "jump_edge_frac": 0.07798,
+    "interp_cells": 55672,
+    "valid_cells": 584903
+   },
+   "identical": true
+  },
+  {
+   "run": "gen_PHerc0191_r03",
+   "reproduced": {
+    "area_geom_cm2": 0.52,
+    "clean_noint_cm2": 0.45,
+    "jump_edge_frac": 0.00336,
+    "interp_cells": 0,
+    "valid_cells": 133413
+   },
+   "shipped": {
+    "area_geom_cm2": 0.52,
+    "clean_noint_cm2": 0.45,
+    "jump_edge_frac": 0.00336,
+    "interp_cells": 0,
+    "valid_cells": 133413
+   },
+   "identical": true,
+   "measured": {
+    "wall_s": 68.7,
+    "peak_rss_mb": 1095.7
+   }
+  },
+  {
+   "run": "gen_PHerc0268_r02alg",
+   "reproduced": {
+    "area_geom_cm2": 1.825,
+    "clean_noint_cm2": 0.228,
+    "jump_edge_frac": 0.07357,
+    "interp_cells": 71107,
+    "valid_cells": 456807
+   },
+   "shipped": {
+    "area_geom_cm2": 1.825,
+    "clean_noint_cm2": 0.228,
+    "jump_edge_frac": 0.07357,
+    "interp_cells": 71107,
+    "valid_cells": 456807
+   },
+   "identical": true
+  },
+  {
+   "run": "gen_PHerc0268_r03",
+   "reproduced": {
+    "area_geom_cm2": 0.219,
+    "clean_noint_cm2": 0.197,
+    "jump_edge_frac": 0.0028,
+    "interp_cells": 0,
+    "valid_cells": 73181
+   },
+   "shipped": {
+    "area_geom_cm2": 0.219,
+    "clean_noint_cm2": 0.197,
+    "jump_edge_frac": 0.0028,
+    "interp_cells": 0,
+    "valid_cells": 73181
+   },
+   "identical": true,
+   "measured": {
+    "wall_s": 60.7,
+    "peak_rss_mb": 906.7
+   }
+  },
+  {
+   "run": "main_r02",
+   "reproduced": {
+    "area_geom_cm2": 5.192,
+    "clean_noint_cm2": 3.352,
+    "jump_edge_frac": 0.01888,
+    "interp_cells": 34399,
+    "valid_cells": 1497671
+   },
+   "shipped": {
+    "area_geom_cm2": 5.192,
+    "clean_noint_cm2": 3.352,
+    "jump_edge_frac": 0.01888,
+    "interp_cells": 34399,
+    "valid_cells": 1497671
+   },
+   "identical": true,
+   "measured": {
+    "wall_s": 166.5,
+    "peak_rss_mb": 11164.1
+   }
+  },
+  {
+   "run": "main_r03",
+   "reproduced": {
+    "area_geom_cm2": 3.974,
+    "clean_noint_cm2": 3.458,
+    "jump_edge_frac": 0.00374,
+    "interp_cells": 0,
+    "valid_cells": 1228714
+   },
+   "shipped": {
+    "area_geom_cm2": 3.974,
+    "clean_noint_cm2": 3.458,
+    "jump_edge_frac": 0.00374,
+    "interp_cells": 0,
+    "valid_cells": 1228714
+   },
+   "identical": true,
+   "measured": {
+    "wall_s": 158.1,
+    "peak_rss_mb": 1654.6
+   }
+  },
+  {
+   "run": "val_naive",
+   "reproduced": {
+    "area_geom_cm2": 0.266,
+    "clean_noint_cm2": 0.101,
+    "jump_edge_frac": 0.02809,
+    "interp_cells": 0,
+    "valid_cells": 65500
+   },
+   "shipped": {
+    "area_geom_cm2": 0.266,
+    "clean_noint_cm2": 0.101,
+    "jump_edge_frac": 0.02809,
+    "interp_cells": 0,
+    "valid_cells": 65500
+   },
+   "identical": true,
+   "median_um": {
+    "reproduced": 462.7,
+    "shipped": 462.7
+   }
+  },
+  {
+   "run": "val_r02",
+   "reproduced": {
+    "area_geom_cm2": 0.692,
+    "clean_noint_cm2": 0.566,
+    "jump_edge_frac": 0.01275,
+    "interp_cells": 2736,
+    "valid_cells": 191023
+   },
+   "shipped": {
+    "area_geom_cm2": 0.692,
+    "clean_noint_cm2": 0.566,
+    "jump_edge_frac": 0.01275,
+    "interp_cells": 2736,
+    "valid_cells": 191023
+   },
+   "identical": true,
+   "median_um": {
+    "reproduced": 20.7,
+    "shipped": 20.7
+   },
+   "measured": {
+    "wall_s": 24.0,
+    "peak_rss_mb": 1570.5
+   }
+  },
+  {
+   "run": "val_r03",
+   "reproduced": {
+    "area_geom_cm2": 0.604,
+    "clean_noint_cm2": 0.58,
+    "jump_edge_frac": 0.00157,
+    "interp_cells": 0,
+    "valid_cells": 179349
+   },
+   "shipped": {
+    "area_geom_cm2": 0.604,
+    "clean_noint_cm2": 0.58,
+    "jump_edge_frac": 0.00157,
+    "interp_cells": 0,
+    "valid_cells": 179349
+   },
+   "identical": true,
+   "median_um": {
+    "reproduced": 19.8,
+    "shipped": 19.8
+   },
+   "measured": {
+    "wall_s": 20.6,
+    "peak_rss_mb": 353.3
+   }
+  },
+  {
+   "run": "val_r03_precise",
+   "reproduced": {
+    "area_geom_cm2": 0.46,
+    "clean_noint_cm2": 0.442,
+    "jump_edge_frac": 0.00143,
+    "interp_cells": 0,
+    "valid_cells": 134906
+   },
+   "shipped": {
+    "area_geom_cm2": 0.46,
+    "clean_noint_cm2": 0.442,
+    "jump_edge_frac": 0.00143,
+    "interp_cells": 0,
+    "valid_cells": 134906
+   },
+   "identical": true,
+   "median_um": {
+    "reproduced": 16.1,
+    "shipped": 16.1
+   }
+  }
+ ]
+}

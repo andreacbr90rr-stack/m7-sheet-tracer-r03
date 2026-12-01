@@ -1,0 +1,16 @@
+{
+ "trace": "results/val_r03",
+ "ref": "data/ref/PHerc0800_20251028222030",
+ "n": 8968,
+ "overlap_frac": 1.0,
+ "median_um": 19.8,
+ "frac_lt_20um": 0.502,
+ "frac_lt_40um": 0.702,
+ "p90_um": 94.9,
+ "signed_radial_median_um": 8.5,
+ "signed_radial_p10_p90": [
+  -19.8,
+  92.5
+ ],
+ "frac_wrong_winding_gt60um": 0.224
+}

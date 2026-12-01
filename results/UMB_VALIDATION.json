@@ -1,0 +1,17 @@
+{
+ "volume": "PHerc0800",
+ "n": 53,
+ "err_vox_median": 807.5,
+ "err_vox_p90": 1217.3,
+ "err_mm_median": 6.98,
+ "note": "disc-centroid estimate vs published umbilicus; used only for the cylindrical frame of the generalisation tests on PHerc0191/PHerc0268",
+ "err_vox_in_main_window": [
+  89.8,
+  139.8,
+  127.9,
+  127.6,
+  260.3,
+  489.1,
+  661.8
+ ]
+}

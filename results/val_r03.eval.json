@@ -1,0 +1,1 @@
+{"dir": "runs/val_r03", "valid_cells": 179349, "interp_cells": 0, "area_geom_cm2": 0.604, "jump_edges": 553, "jump_edge_frac": 0.00157, "clean_area_cm2": 0.58, "clean_noint_cm2": 0.58, "guard_vox": 3.0}

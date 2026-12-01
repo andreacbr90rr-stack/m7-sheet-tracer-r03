@@ -1,0 +1,86 @@
+{
+ "format": "tifxyz",
+ "scale": [
+  0.5,
+  0.5
+ ],
+ "type": "seg",
+ "uuid": "ext_r02alg",
+ "bbox": [
+  [
+   2261.0038884923997,
+   4185.4770392746195,
+   10400.0
+  ],
+  [
+   4982.9262123176895,
+   7148.636884177362,
+   13798.0
+  ]
+ ],
+ "provenance": "m7-sheet-tracer (m7 surface prediction + umbilicus, cylindrical region growing)",
+ "qa": {
+  "interpolated_cells": 72405,
+  "interpolated_frac": 0.0267,
+  "winding_jump_seams": {
+   "seam_cells": 147927,
+   "seam_frac": 0.0546,
+   "edges_over_guard": 93722
+  },
+  "grid": [
+   1816,
+   1700
+  ],
+  "cell_L0_vox": 2,
+  "assigned_cells": 2709406,
+  "fill_frac": 0.878,
+  "area_mm2": 983.7,
+  "area_cm2": 9.84,
+  "contiguous": "largest seam-free component kept (4-connected, every kept edge |dr|<=guard)",
+  "dr_neighbour_um_p50_p99_max": [
+   8.6,
+   34.6,
+   1490.7
+  ],
+  "winding_jump_guard_um": 25.9,
+  "adjacent_sheet_spacing_um_p10_p50": [
+   95.0,
+   142.6
+  ],
+  "self_intersection": "none possible: single-valued height field r=f(theta,z) in cylindrical frame",
+  "mean_crossings_per_column": 22.02,
+  "relax_log": [],
+  "peak_rss_mb": 1760.7,
+  "args": {
+   "pred": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0800/representations/predictions/surfaces/20250521135224-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+   "umb": "data/umb/PHerc0800.json",
+   "out": "runs/ext_r02alg",
+   "theta0": 150.0,
+   "dtheta": 160.0,
+   "z0": 10400,
+   "z1": 13800,
+   "r0": 1300.0,
+   "dr": 250.0,
+   "tol": 1.5,
+   "seed_r": null,
+   "bridge": 3,
+   "extrap": 1,
+   "um": 8.64,
+   "relax": 0,
+   "win": 7,
+   "minsup": 8,
+   "neck": -1,
+   "split_runs": 0,
+   "naive": 0,
+   "kmax": 64,
+   "nseed": 6
+  },
+  "sec": 42.9,
+  "block_L1_shape_last_slab": [
+   68,
+   1416,
+   1056
+  ],
+  "bytes_decompressed_read": 2582153472
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "title": "m7-sheet-tracer R03: interpolation-free, winding-jump-suppressed sheet tracing on the public m7 surface predictions (PHerc0800)",
+ "date": "2026-12-01",
+ "status": "prepared, NOT submitted; release and licence subject to owner approval",
+ "evaluator": "src/eval_surface.py (tracer-agnostic, coordinates only). Headline = clean_noint_cm2: largest 4-connected component after removing winding-jump cells (radial step > 3 L0 voxels = 25.9 um, dilated by 1 cell) and interpolated cells.",
+ "reference": "public auto-grown segment PHerc0800/20251028222030 (VC3D auto-grow output, NOT human ground truth)",
+ "headline": {
+  "VAL_window_vs_reference": {
+   "window": "PHerc0800 z11500-12500, theta 150+-20 deg, r 1100+-150 vox",
+   "R02": {
+    "area_geom_cm2": 0.692,
+    "clean_noint_cm2": 0.566,
+    "jump_edge_frac": 0.01275,
+    "interp_cells": 2736,
+    "median_um": 20.7,
+    "frac_lt_20um": 0.488,
+    "p90_um": 96.3,
+    "frac_wrong_winding_gt60um": 0.237,
+    "wall_s": 24.6,
+    "peak_rss_mb": 1573
+   },
+   "R03_default": {
+    "area_geom_cm2": 0.604,
+    "clean_noint_cm2": 0.58,
+    "jump_edge_frac": 0.00157,
+    "interp_cells": 0,
+    "median_um": 19.8,
+    "frac_lt_20um": 0.502,
+    "p90_um": 94.9,
+    "frac_wrong_winding_gt60um": 0.224,
+    "wall_s": 20.5,
+    "peak_rss_mb": 351
+   },
+   "R03_precise_neck6": {
+    "area_geom_cm2": 0.46,
+    "clean_noint_cm2": 0.442,
+    "jump_edge_frac": 0.00143,
+    "interp_cells": 0,
+    "median_um": 16.1,
+    "frac_lt_20um": 0.595,
+    "p90_um": 68.3,
+    "frac_wrong_winding_gt60um": 0.127,
+    "tracer_sec": 21.0,
+    "peak_rss_mb": 353
+   },
+   "naive_per_column_baseline": {
+    "clean_noint_cm2": 0.101,
+    "median_um": 462.7,
+    "frac_wrong_winding_gt60um": 1.0
+   }
+  },
+  "MAIN_window": {
+   "window": "PHerc0800 z10800-13400, theta 150+-55 deg, r 1300+-125 vox",
+   "R02": {
+    "area_geom_cm2": 5.192,
+    "clean_area_cm2": 3.526,
+    "clean_noint_cm2": 3.352,
+    "jump_edge_frac": 0.01888,
+    "interp_cells": 34399,
+    "wall_s": 181.7,
+    "peak_rss_mb": 11166,
+    "clean_noint_cm2_per_min": 1.107
+   },
+   "R03_default": {
+    "area_geom_cm2": 3.974,
+    "clean_area_cm2": 3.458,
+    "clean_noint_cm2": 3.458,
+    "jump_edge_frac": 0.00374,
+    "interp_cells": 0,
+    "tracer_sec": 159.2,
+    "peak_rss_mb": 1655,
+    "clean_noint_cm2_per_min": 1.303,
+    "bytes_decompressed_read": 1135236648
+   },
+   "note": "R02 external checker (R02 round) reported clean 3.949 / largest clean component 3.708 cm2 using the R02-native seam definition; with the common evaluator used here R02 = 3.352 cm2."
+  },
+  "EXT_window": {
+   "window": "PHerc0800 z10400-13800, theta 150+-80 deg, r 1300+-125 vox (same crossings for both algorithms)",
+   "R02_algorithm": {
+    "area_geom_cm2": 9.837,
+    "clean_noint_cm2": 5.113,
+    "jump_edge_frac": 0.02534,
+    "interp_cells": 72405
+   },
+   "R03_default": {
+    "area_geom_cm2": 5.958,
+    "clean_noint_cm2": 5.16,
+    "jump_edge_frac": 0.00464,
+    "interp_cells": 0,
+    "tracer_sec": 306.3,
+    "peak_rss_mb": 3001
+   },
+   "novelty": "both surfaces lie almost entirely (>99% of cells) farther than 40 um from all 6 public PHerc0800 segments checked, i.e. they cover sheet area not covered by those segments; correctness there is NOT verified against any reference"
+  },
+  "GENERALISATION": {
+   "note": "no public segments or umbilicus: automatic seed + local min-run-length frame; no reference available, only self-consistency metrics",
+   "PHerc0191": {
+    "R03_default": {
+     "clean_noint_cm2": 0.45,
+     "jump_edge_frac": 0.00336
+    },
+    "R02_algorithm": {
+     "area_geom_cm2": 2.859,
+     "clean_noint_cm2": 0.474,
+     "jump_edge_frac": 0.07798,
+     "interp_cells": 55672
+    },
+    "best_R03_ablation_relax0": 0.507
+   },
+   "PHerc0268": {
+    "R03_default": {
+     "clean_noint_cm2": 0.197,
+     "jump_edge_frac": 0.0028
+    },
+    "R02_algorithm": {
+     "area_geom_cm2": 1.825,
+     "clean_noint_cm2": 0.228,
+     "jump_edge_frac": 0.07357,
+     "interp_cells": 71107
+    },
+    "best_R03_ablation": 0.194
+   }
+  }
+ },
+ "targets": {
+  "clean_contiguous_noint_gt_4cm2": {
+   "met": "only in the EXT window (5.16 cm2); NOT in the R02 main window (3.458 cm2). The R02 algorithm also exceeds 4 cm2 in EXT (5.113), so this is not an R03-specific gain."
+  },
+  "lower_median_error": {
+   "met": "yes, small: 20.7 -> 19.8 um (default), 16.1 um (precise mode, 22% less area)"
+  },
+  "fewer_winding_jumps": {
+   "met": "yes: 5x (main), 5.5x (ext), 8x (val), 23-26x (generalisation)"
+  },
+  "visible_fibres": {
+   "met": "qualitatively in renders (figs/FIBERS_*.png); quantitative fibre-coherence metric did NOT discriminate on- vs off-sheet (negative result)"
+  },
+  "cost": {
+   "met": "measured: R03 main 159 s, 1.66 GB RAM vs R02 182 s, 11.2 GB; network bytes not metered separately (decompressed bytes read reported)"
+  }
+ },
+ "negative_results": [
+  "clean area barely changes in the same window (main 3.352 -> 3.458 cm2; ext 5.113 -> 5.160): R03 mostly removes wrong area rather than finding new correct area",
+  "structure-tensor fibre coherence peaks off-surface (layer -15), so it is not a usable label-free quality metric",
+  "on-sheet CT contrast of rendered surfaces 15.01 (R03) vs 14.82 (R02): essentially no difference",
+  "umbilicus estimation from CT (disc centroid) has median error 6.98 mm on PHerc0800; structure-tensor variants also inaccurate",
+  "curvature-fit and plane structure-tensor local frames failed (tiny areas or wrong winding, 278 um median error on VAL)",
+  "without an umbilicus (min-run-length local frame) VAL median error rises to 43.6 um",
+  "generalisation to PHerc0191 / PHerc0268 gives < 0.51 cm2 clean area; the R02 algorithm has slightly higher clean area there (with ~25x more jumps)",
+  "splitting merged thick runs gave mixed results (split 8 worse; split 7 + neck 3 better median on VAL but lower area on MAIN)",
+  "plane-fit relaxation oscillates and does not fully converge (~8k cell changes per iteration on MAIN after 30 iterations)",
+  "neck cutting trades area for accuracy",
+  "naive per-column tracing fails (462.7 um median error)"
+ ],
+ "not_executed": [
+  "VC3D (C++/GUI build not attempted; no comparison claimed)",
+  "ScrollFiesta (not available; no comparison claimed)",
+  "villa neural_tracing (needs a trained checkpoint not located publicly; CUDA default)",
+  "ThaumatoAnakalyptor (GPU pipeline; not attempted)",
+  "opening the tifxyz outputs in VC3D (format follows tifxyz conventions but compatibility not verified in VC3D)"
+ ],
+ "reproducibility": {
+  "clean_room": "all 12 runs (VAL/MAIN/EXT/GEN, R02 and R03) reproduced exactly from an empty directory with fresh public downloads; see CLEANROOM_REPRO.json",
+  "render": "fibre render not re-run in the clean room; fiber_figs.py re-run on the existing render reproduced FIBER_METRICS exactly"
+ },
+ "claims_not_made": [
+  "no text, letters or ink detection",
+  "no human-verified ground truth",
+  "no prize expectation"
+ ],
+ "errata_v2": {
+  "file": "ERRATA_v2.md",
+  "status": "supersedes v1 headline wording and eval numbers",
+  "eval_v2": "results/*.eval_v2.json",
+  "note": "R03 jump edges = 0 with eps 0.001; R02-vs-R03 area comparable only on VAL; clean != correct sheet"
+ }
+}

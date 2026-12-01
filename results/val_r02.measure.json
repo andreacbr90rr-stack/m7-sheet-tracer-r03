@@ -1,0 +1,6 @@
+{
+ "cmd": "python baseline/sheet_tracer_r02.py --out runs/val_r02 --pred https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0800/representations/predictions/surfaces/20250521135224-surface-20260413222639-surface-m7-L0-th0.2.zarr --umb data/umb/PHerc0800.json --theta0 150 --dtheta 40 --z0 11500 --z1 12500 --r0 1100 --dr 300 --seed_r 1046.8 --tol 1.5 --extrap 1 --bridge 3",
+ "returncode": 0,
+ "wall_s": 24.6,
+ "peak_rss_mb": 1573.1
+}

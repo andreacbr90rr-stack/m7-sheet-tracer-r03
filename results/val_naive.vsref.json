@@ -1,0 +1,16 @@
+{
+ "trace": "results/val_naive",
+ "ref": "data/ref/PHerc0800_20251028222030",
+ "n": 3275,
+ "overlap_frac": 0.193,
+ "median_um": 462.7,
+ "frac_lt_20um": 0.0,
+ "frac_lt_40um": 0.0,
+ "p90_um": 491.7,
+ "signed_radial_median_um": -492.0,
+ "signed_radial_p10_p90": [
+  -613.8,
+  -422.3
+ ],
+ "frac_wrong_winding_gt60um": 1.0
+}

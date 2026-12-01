@@ -1,0 +1,11 @@
+# exact versions used for every number in BENCHMARK.json / RESULT.json (Python 3.12.16, Linux x86_64, CPU only)
+numpy==2.5.4
+scipy==1.18.1
+zarr==2.18.7
+numcodecs==0.15.1
+fsspec==2026.9.0
+aiohttp==3.14.5
+requests==2.34.2
+tifffile==2026.11.26
+scikit-image==0.26.0
+matplotlib==3.11.2

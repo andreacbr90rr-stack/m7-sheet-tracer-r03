@@ -1,0 +1,240 @@
+{
+ "format": "tifxyz",
+ "scale": [
+  0.5,
+  0.5
+ ],
+ "type": "seg",
+ "uuid": "main_r03",
+ "bbox": [
+  [
+   2466.3779918466357,
+   4655.2406174234275,
+   10800.0
+  ],
+  [
+   4161.315685343755,
+   7015.5392001073305,
+   13398.0
+  ]
+ ],
+ "provenance": "m7-sheet-tracer (m7 surface prediction + umbilicus, cylindrical region growing)",
+ "qa": {
+  "interpolated_cells": 0,
+  "interpolated_frac": 0.0,
+  "winding_jump_seams": {
+   "seam_cells": 0,
+   "seam_frac": 0.0,
+   "edges_over_guard": 0
+  },
+  "grid": [
+   1248,
+   1300
+  ],
+  "cell_L0_vox": 2,
+  "assigned_cells": 1228714,
+  "fill_frac": 0.757,
+  "area_mm2": 397.4,
+  "area_cm2": 3.97,
+  "contiguous": "largest seam-free component kept (4-connected, every kept edge |dr|<=guard)",
+  "dr_neighbour_um_p50_p99_max": [
+   4.3,
+   21.6,
+   25.9
+  ],
+  "winding_jump_guard_um": 25.9,
+  "adjacent_sheet_spacing_um_p10_p50": [
+   95.0,
+   138.2
+  ],
+  "self_intersection": "none possible: single-valued height field r=f(theta,z) in cylindrical frame",
+  "mean_crossings_per_column": 23.36,
+  "relax_log": [
+   {
+    "it": 0,
+    "assigned": 1340087,
+    "changed": 93239
+   },
+   {
+    "it": 1,
+    "assigned": 1357197,
+    "changed": 35457
+   },
+   {
+    "it": 2,
+    "assigned": 1345316,
+    "changed": 22753
+   },
+   {
+    "it": 3,
+    "assigned": 1354460,
+    "changed": 18302
+   },
+   {
+    "it": 4,
+    "assigned": 1347904,
+    "changed": 15268
+   },
+   {
+    "it": 5,
+    "assigned": 1354173,
+    "changed": 13705
+   },
+   {
+    "it": 6,
+    "assigned": 1348602,
+    "changed": 12338
+   },
+   {
+    "it": 7,
+    "assigned": 1354628,
+    "changed": 11669
+   },
+   {
+    "it": 8,
+    "assigned": 1349998,
+    "changed": 10973
+   },
+   {
+    "it": 9,
+    "assigned": 1355320,
+    "changed": 10870
+   },
+   {
+    "it": 10,
+    "assigned": 1350370,
+    "changed": 10216
+   },
+   {
+    "it": 11,
+    "assigned": 1355123,
+    "changed": 9962
+   },
+   {
+    "it": 12,
+    "assigned": 1350430,
+    "changed": 9393
+   },
+   {
+    "it": 13,
+    "assigned": 1355572,
+    "changed": 9504
+   },
+   {
+    "it": 14,
+    "assigned": 1351018,
+    "changed": 9238
+   },
+   {
+    "it": 15,
+    "assigned": 1355879,
+    "changed": 9191
+   },
+   {
+    "it": 16,
+    "assigned": 1351146,
+    "changed": 8940
+   },
+   {
+    "it": 17,
+    "assigned": 1355931,
+    "changed": 8793
+   },
+   {
+    "it": 18,
+    "assigned": 1351378,
+    "changed": 8718
+   },
+   {
+    "it": 19,
+    "assigned": 1356378,
+    "changed": 8822
+   },
+   {
+    "it": 20,
+    "assigned": 1351748,
+    "changed": 8668
+   },
+   {
+    "it": 21,
+    "assigned": 1356510,
+    "changed": 8571
+   },
+   {
+    "it": 22,
+    "assigned": 1352119,
+    "changed": 8345
+   },
+   {
+    "it": 23,
+    "assigned": 1357035,
+    "changed": 8386
+   },
+   {
+    "it": 24,
+    "assigned": 1352455,
+    "changed": 8410
+   },
+   {
+    "it": 25,
+    "assigned": 1356948,
+    "changed": 8309
+   },
+   {
+    "it": 26,
+    "assigned": 1352181,
+    "changed": 8185
+   },
+   {
+    "it": 27,
+    "assigned": 1357191,
+    "changed": 8325
+   },
+   {
+    "it": 28,
+    "assigned": 1352792,
+    "changed": 8316
+   },
+   {
+    "it": 29,
+    "assigned": 1357437,
+    "changed": 8202
+   },
+   {
+    "sec": 34.7
+   }
+  ],
+  "peak_rss_mb": 1655.3,
+  "args": {
+   "pred": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0800/representations/predictions/surfaces/20250521135224-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+   "umb": "data/umb/PHerc0800.json",
+   "out": "runs/main_r03",
+   "theta0": 150.0,
+   "dtheta": 110.0,
+   "z0": 10800,
+   "z1": 13400,
+   "r0": 1300.0,
+   "dr": 250.0,
+   "tol": 1.5,
+   "seed_r": null,
+   "bridge": 0,
+   "extrap": 1,
+   "um": 8.64,
+   "relax": 30,
+   "win": 7,
+   "minsup": 8,
+   "neck": 0,
+   "split_runs": 0,
+   "naive": 0,
+   "kmax": 64,
+   "nseed": 5
+  },
+  "sec": 159.2,
+  "block_L1_shape_last_slab": [
+   52,
+   1135,
+   774
+  ],
+  "bytes_decompressed_read": 1135236648
+ }
+}

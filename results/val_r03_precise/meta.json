@@ -1,0 +1,240 @@
+{
+ "format": "tifxyz",
+ "scale": [
+  0.5,
+  0.5
+ ],
+ "type": "seg",
+ "uuid": "val_r03_precise",
+ "bbox": [
+  [
+   2957.115373881298,
+   5485.45619137023,
+   11500.0
+  ],
+  [
+   3496.224071886122,
+   6309.121680226441,
+   12382.0
+  ]
+ ],
+ "provenance": "m7-sheet-tracer (m7 surface prediction + umbilicus, cylindrical region growing)",
+ "qa": {
+  "interpolated_cells": 0,
+  "interpolated_frac": 0.0,
+  "winding_jump_seams": {
+   "seam_cells": 0,
+   "seam_frac": 0.0,
+   "edges_over_guard": 0
+  },
+  "grid": [
+   384,
+   500
+  ],
+  "cell_L0_vox": 2,
+  "assigned_cells": 134906,
+  "fill_frac": 0.703,
+  "area_mm2": 46.0,
+  "area_cm2": 0.46,
+  "contiguous": "largest seam-free component kept (4-connected, every kept edge |dr|<=guard)",
+  "dr_neighbour_um_p50_p99_max": [
+   4.3,
+   21.6,
+   25.9
+  ],
+  "winding_jump_guard_um": 25.9,
+  "adjacent_sheet_spacing_um_p10_p50": [
+   86.4,
+   121.0
+  ],
+  "self_intersection": "none possible: single-valued height field r=f(theta,z) in cylindrical frame",
+  "mean_crossings_per_column": 30.92,
+  "relax_log": [
+   {
+    "it": 0,
+    "assigned": 183262,
+    "changed": 6262
+   },
+   {
+    "it": 1,
+    "assigned": 183951,
+    "changed": 1677
+   },
+   {
+    "it": 2,
+    "assigned": 183829,
+    "changed": 925
+   },
+   {
+    "it": 3,
+    "assigned": 184017,
+    "changed": 666
+   },
+   {
+    "it": 4,
+    "assigned": 183968,
+    "changed": 506
+   },
+   {
+    "it": 5,
+    "assigned": 184099,
+    "changed": 440
+   },
+   {
+    "it": 6,
+    "assigned": 184029,
+    "changed": 358
+   },
+   {
+    "it": 7,
+    "assigned": 184136,
+    "changed": 317
+   },
+   {
+    "it": 8,
+    "assigned": 184092,
+    "changed": 297
+   },
+   {
+    "it": 9,
+    "assigned": 184189,
+    "changed": 291
+   },
+   {
+    "it": 10,
+    "assigned": 184131,
+    "changed": 236
+   },
+   {
+    "it": 11,
+    "assigned": 184215,
+    "changed": 225
+   },
+   {
+    "it": 12,
+    "assigned": 184175,
+    "changed": 227
+   },
+   {
+    "it": 13,
+    "assigned": 184259,
+    "changed": 215
+   },
+   {
+    "it": 14,
+    "assigned": 184196,
+    "changed": 207
+   },
+   {
+    "it": 15,
+    "assigned": 184276,
+    "changed": 196
+   },
+   {
+    "it": 16,
+    "assigned": 184217,
+    "changed": 177
+   },
+   {
+    "it": 17,
+    "assigned": 184305,
+    "changed": 178
+   },
+   {
+    "it": 18,
+    "assigned": 184243,
+    "changed": 176
+   },
+   {
+    "it": 19,
+    "assigned": 184314,
+    "changed": 181
+   },
+   {
+    "it": 20,
+    "assigned": 184252,
+    "changed": 169
+   },
+   {
+    "it": 21,
+    "assigned": 184320,
+    "changed": 154
+   },
+   {
+    "it": 22,
+    "assigned": 184252,
+    "changed": 148
+   },
+   {
+    "it": 23,
+    "assigned": 184322,
+    "changed": 140
+   },
+   {
+    "it": 24,
+    "assigned": 184264,
+    "changed": 136
+   },
+   {
+    "it": 25,
+    "assigned": 184340,
+    "changed": 140
+   },
+   {
+    "it": 26,
+    "assigned": 184276,
+    "changed": 138
+   },
+   {
+    "it": 27,
+    "assigned": 184340,
+    "changed": 137
+   },
+   {
+    "it": 28,
+    "assigned": 184276,
+    "changed": 132
+   },
+   {
+    "it": 29,
+    "assigned": 184346,
+    "changed": 139
+   },
+   {
+    "sec": 3.6
+   }
+  ],
+  "peak_rss_mb": 352.8,
+  "args": {
+   "pred": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0800/representations/predictions/surfaces/20250521135224-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+   "umb": "data/umb/PHerc0800.json",
+   "out": "runs/val_r03_precise",
+   "theta0": 150.0,
+   "dtheta": 40.0,
+   "z0": 11500,
+   "z1": 12500,
+   "r0": 1100.0,
+   "dr": 300.0,
+   "tol": 1.5,
+   "seed_r": 1046.8,
+   "bridge": 0,
+   "extrap": 1,
+   "um": 8.64,
+   "relax": 30,
+   "win": 7,
+   "minsup": 8,
+   "neck": 6,
+   "split_runs": 0,
+   "naive": 0,
+   "kmax": 64,
+   "nseed": 1
+  },
+  "sec": 21.0,
+  "block_L1_shape_last_slab": [
+   20,
+   480,
+   448
+  ],
+  "bytes_decompressed_read": 118443840
+ }
+}

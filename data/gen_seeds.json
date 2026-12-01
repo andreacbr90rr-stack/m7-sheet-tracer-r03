@@ -1,0 +1,32 @@
+{
+ "PHerc0191": {
+  "z_mid": 9488,
+  "shape": [
+   18977,
+   8387,
+   8387
+  ],
+  "disc_R_vox": 2449.7712022558226,
+  "seed_x": 4811.083561176511,
+  "seed_y": 5226.487234439979,
+  "angle": 60,
+  "pred_density": 0.62109375,
+  "pred": "PHerc0191/representations/predictions/surfaces/20250821151635-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "vol": "PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked.zarr/"
+ },
+ "PHerc0268": {
+  "z_mid": 7416,
+  "shape": [
+   14833,
+   12145,
+   12145
+  ],
+  "disc_R_vox": 4312.059907244066,
+  "seed_x": 3717.6117120523963,
+  "seed_y": 5880.723250402093,
+  "angle": 180,
+  "pred_density": 0.37890625,
+  "pred": "PHerc0268/representations/predictions/surfaces/20251110183117-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "vol": "PHerc0268/volumes/20251110183117-8.640um-1.2m-116keV-masked.zarr/"
+ }
+}

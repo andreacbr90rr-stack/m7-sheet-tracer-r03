@@ -1,0 +1,1 @@
+{"dir": "runs/val_naive", "valid_cells": 65500, "interp_cells": 0, "area_geom_cm2": 0.266, "jump_edges": 3613, "jump_edge_frac": 0.02809, "clean_area_cm2": 0.101, "clean_noint_cm2": 0.101, "guard_vox": 3.0}
